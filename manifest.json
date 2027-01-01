@@ -1,14 +1,14 @@
 {
   "app": "VoxFluens",
-  "version": "2.4.220",
+  "version": "2.4.221",
   "channel": "stable",
-  "url": "https://github.com/samuelcartaxo/voxfluens-releases/releases/download/v2.4.220/app-2.4.220.zip",
-  "sha256": "C69E92A3AF197B4E655627629FB0E6220C1051810C43BA67A143DDCDC7EE2535",
+  "url": "https://github.com/samuelcartaxo/voxfluens-releases/releases/download/v2.4.221/app-2.4.221.zip",
+  "sha256": "8E9BF8FC82EEE7F4289C245669BCFBEE2FB00DAEEA07C8A69D5869294738D396",
   "notes": "",
   "exe_release": false,
-  "published_at": "2026-12-28T16:34:15-03:00",
+  "published_at": "2027-01-01T10:42:48-03:00",
   "assets": {
-    "app-2.4.220.zip": "https://github.com/samuelcartaxo/voxfluens-releases/releases/download/v2.4.220/app-2.4.220.zip",
-    "app-2.4.220.sha256": "https://github.com/samuelcartaxo/voxfluens-releases/releases/download/v2.4.220/app-2.4.220.sha256"
+    "app-2.4.221.zip": "https://github.com/samuelcartaxo/voxfluens-releases/releases/download/v2.4.221/app-2.4.221.zip",
+    "app-2.4.221.sha256": "https://github.com/samuelcartaxo/voxfluens-releases/releases/download/v2.4.221/app-2.4.221.sha256"
   }
 }
